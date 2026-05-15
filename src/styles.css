@@ -1,1 +1,25 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-ai-bg: #0b0f19;
+    --color-ai-surface: #151b2b;
+    --color-ai-primary: #6366f1;
+    --color-ai-secondary: #8b5cf6;
+    --color-ai-accent: #10b981;
+    --color-ai-text: #f3f4f6;
+    --color-ai-muted: #9ca3af;
+    --color-ai-border: #232c43;
+  }
+
+  body {
+    background-color: var(--color-ai-bg);
+    color: var(--color-ai-text);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
