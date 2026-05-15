@@ -13,7 +13,7 @@ export interface MatchResponse {
   providedIn: 'root'
 })
 export class AiService {
-  private readonly API_URL = 'http://localhost:8001/api';
+  private readonly API_URL = 'https://chandratej1947-ai-career-backend.hf.space/api';
 
   async analyzeMatch(resumeFile: File, jobDescription: string): Promise<MatchResponse> {
     try {
